@@ -1,0 +1,861 @@
+Site ID,Name,Vegetation Abbreviation (IGBP),AmeriFlux FLUXNET Data Start,AmeriFlux FLUXNET Data End
+US-ALQ,Allequash Creek Site,WET,2015.0,2025.0
+US-BFS,Robert J. Bernard Biological Field Station,OSH,,
+US-CAK,Council Alaska Tundra,GRA,2024.0,2025.0
+US-CRK,Davy Crockett National Forest,ENF,2022.0,2025.0
+US-Dmg,Dutch Slough Marsh Gilbert Tract,WET,2021.0,2025.0
+US-EA6,Camp Wood Shield Ranch Oak Savannah,WSA,2023.0,2023.0
+US-EKH,Elkhorn Slough Hester Marsh,WET,2022.0,2024.0
+US-EKN,Elkhorn Slough North Marsh,WET,2023.0,2024.0
+US-EKP,Elkhorn Slough Porter Marsh,WET,2022.0,2024.0
+US-EKY,Elkhorn Slough Yampah Marsh,WET,,
+US-GL2,Granite Island,WAT,,
+US-Ha1,Harvard Forest EMS Tower (HFR1),DBF,1991.0,2025.0
+US-Ha2,Harvard Forest Hemlock Site,ENF,,
+US-HBK,Hubbard Brook Experimental Forest,DBF,2016.0,2024.0
+US-Ho1,Howland Forest (main tower),ENF,1996.0,2023.0
+US-Hsm,Hill Slough Marsh,WET,2021.0,2025.0
+US-Los,Lost Creek,WET,2000.0,2025.0
+US-MBP,Marcell Bog Lake Peatland,WET,2009.0,2024.0
+US-MCP,"Moro Cojo Slough, PG&E Treatment Wetland",WET,,
+US-Me2,Metolius mature ponderosa pine,ENF,2002.0,2022.0
+US-Me4,Metolius-old aged ponderosa pine,ENF,,
+US-Me6,Metolius Young Pine Burn,ENF,2010.0,2025.0
+US-Mo2,LTAR CMRB Tucker Prairie (CMRB TP),GRA,2018.0,2024.0
+US-Mpj,Mountainair Pinyon-Juniper Woodland,WSA,2008.0,2025.0
+US-Myb,Mayberry Wetland,WET,2010.0,2025.0
+US-NC2,NC_Loblolly Plantation,ENF,2005.0,2025.0
+US-NC4,NC_AlligatorRiver,WET,2009.0,2025.0
+US-NR1,Niwot Ridge Forest (LTER NWT1),ENF,1998.0,2025.0
+US-NVa,"Desert Research Institute Cropland site 1 - Diamond Valley, Nevada",CRO,,
+US-NVb,"Desert Research Institute Cropland site 2 - Railroad Valley, Nevada",CRO,,
+US-NVc,"Desert Research Institute Phreatophyte site 1 - Railroad Valley, Nevada",OSH,,
+US-NVd,"Desert Research Institute Phreatophyte site 2 - Carson Desert, Nevada",OSH,,
+US-NVe,"Desert Research Institute Phreatophyte site 3 - Desert Valley, Nevada",OSH,,
+US-NVf,"Desert Research Institute Phreatophyte site 4 - Columbus Salt Marsh, Nevada",OSH,,
+US-NVg,"Desert Research Institute Phreatophyte site 5 - Stillwater Refuge, Nevada",OSH,,
+US-OWC,Old Woman Creek,WET,2015.0,2025.0
+US-PFa,Park Falls/WLEF,MF,,
+US-Ro4,Rosemount Prairie,GRA,2014.0,2025.0
+US-Ro5,Rosemount I18_South,CRO,2017.0,2024.0
+US-Ro6,Rosemount I18_North,CRO,2017.0,2024.0
+US-RRC,Rice Rivers Center Marsh,WET,2022.0,2024.0
+US-Seg,Sevilleta grassland,GRA,2007.0,2025.0
+US-Ses,Sevilleta shrubland,OSH,2007.0,2025.0
+US-SRG,Santa Rita Grassland,GRA,2008.0,2025.0
+US-SRM,Santa Rita Mesquite,WSA,2004.0,2025.0
+US-Syv,Sylvania Wilderness Area,MF,2001.0,2025.0
+US-TEF,Tenderfoot Creek Experimental Forest,ENF,,
+US-Ton,Tonzi Ranch,WSA,2001.0,2025.0
+US-Tw4,Twitchell East End Wetland,WET,2013.0,2024.0
+US-UMB,Univ. of Mich. Biological Station,DBF,2007.0,2021.0
+US-UMd,UMBS Disturbance,DBF,2007.0,2025.0
+US-Var,Vaira Ranch- Ione,GRA,2000.0,2025.0
+US-Vcm,Valles Caldera Mixed Conifer,ENF,2007.0,2025.0
+US-Vcp,Valles Caldera Ponderosa Pine,ENF,2007.0,2025.0
+US-Vcs,Valles Caldera Sulphur Springs Mixed Conifer,ENF,,
+US-Whs,Walnut Gulch Lucky Hills Shrub,OSH,2007.0,2025.0
+US-Wjs,Willard Juniper Savannah,SAV,2007.0,2025.0
+US-Wkg,Walnut Gulch Kendall Grasslands,GRA,2004.0,2025.0
+US-WT1,"Kress, TX no-till cotton and grain sorghum production",CRO,2023.0,2024.0
+US-WT2,Stratford CSI,GRA,,
+US-WT3,Stratford LICOR,GRA,,
+US-ZF1,Zumwalt Farm Treatment,CRO,2024.0,2025.0
+US-ZF2,Zumwalt Farm Control,CRO,2024.0,2025.0
+CA-AF1,Acadia Research Forest,MF,,
+CA-BCW,Big Creek Watershed,WET,,
+CA-Cbo,"Ontario - Mixed Deciduous, Borden Forest Site",DBF,1996.0,2024.0
+CA-CF3,Churchill Fen Site 3,WET,2022.0,2025.0
+CA-GL3,Long Point,WAT,,
+CA-GL4,Nine Mile Lighthouse,WAT,,
+CA-LP1,British Columbia - Mountain pine beetle-attacked lodgepole pine stand ,ENF,2007.0,2024.0
+CA-RSB,Resolute Bay Polar Desert,BSV,,
+CA-WRF,White River Fen,WET,,
+PR-xGU,NEON Guanica Forest (GUAN),EBF,2019.0,2024.0
+PR-xLA,NEON Lajas Experimental Station (LAJA),GRA,2019.0,2024.0
+US-ARM,ARM Southern Great Plains site- Lamont,CRO,2003.0,2025.0
+US-Bi1,Bouldin Island Alfalfa,CRO,2016.0,2024.0
+US-Bi2,Bouldin Island corn,CRO,2017.0,2025.0
+US-BZB,Bonanza Creek Thermokarst Bog,WET,2011.0,2025.0
+US-BZF,Bonanza Creek Rich Fen,WET,2011.0,2025.0
+US-BZo,Bonanza Creek Old Thermokarst Bog,WET,2018.0,2025.0
+US-BZS,Bonanza Creek Black Spruce,ENF,2010.0,2024.0
+US-CdM,Cedar Mesa,WSA,2019.0,2024.0
+US-Ced,Cedar Bridge,ENF,2005.0,2014.0
+US-CGG,Concord Grazed Grassland,GRA,2019.0,2024.0
+US-CLS,Coles Farm South,CRO,,
+US-DS3,Staten Rice 1,CRO,2021.0,2025.0
+US-DUF,Denver Urban Field Station,URB,,
+US-EA4,EAA Field Research Park Woodland,MF,2021.0,2025.0
+US-Elm,Everglades (long hydroperiod marsh),WET,2008.0,2024.0
+US-GLE,GLEES,ENF,2005.0,2020.0
+US-HB2,Hobcaw Barony Mature Longleaf Pine,ENF,2018.0,2024.0
+US-Ho2,Howland Forest (west tower),ENF,1999.0,2025.0
+US-Ho3,Howland Forest (harvest site),ENF,2003.0,2021.0
+US-ICh,Imnavait Creek Watershed Heath Tundra,OSH,2007.0,2025.0
+US-ICs,Imnavait Creek Watershed Wet Sedge Tundra,WET,2007.0,2025.0
+US-ICt,Imnavait Creek Watershed Tussock Tundra,OSH,2007.0,2025.0
+US-KPL,Lily Lake Fen,WET,2021.0,2024.0
+US-LMS,LMRB LTAR Schmidt Farm,CRO,,
+US-LMW,Mississippi ARS Watts,CRO,,
+US-MEF,Manitou Experimental Forest,ENF,2024.0,2025.0
+US-MMS,Morgan Monroe State Forest,DBF,1999.0,2023.0
+US-Mo1,LTAR CMRB Field 1 (CMRB ASP),CRO,2015.0,2024.0
+US-Mo3,LTAR CMRB Field 3 (CMRB BAU),CRO,2016.0,2023.0
+US-MZA,"Hidden Marsh, Montezuma NWR",WET,2024.0,2025.0
+US-NC5,NC Butner Farm,ENF,2025.0,2025.0
+US-Ne1,Mead - irrigated continuous maize site,CRO,2001.0,2024.0
+US-Ne2,Mead - irrigated maize-soybean rotation site,CRO,2001.0,2024.0
+US-Ne3,Mead - rainfed maize-soybean rotation site,CRO,2001.0,2024.0
+US-NR3,Niwot Ridge Alpine (T-Van West),GRA,2007.0,2024.0
+US-NR4,Niwot Ridge Alpine (T-Van East),GRA,,
+US-NSa,NASA HAQ - SJV East Irrigated Vineyard,CRO,2023.0,2025.0
+US-NSb,NASA HAQ - SJV West Irrigated Cotton,CRO,2023.0,2025.0
+US-ONA,Florida pine flatwoods,GRA,2016.0,2022.0
+US-RGA,Arkansas Corn Farm,CRO,2021.0,2024.0
+US-RGF,Stanislaus County Forage Farm,CRO,2023.0,2024.0
+US-RGo,Glenn County Organic Rice Farm,CRO,2021.0,2024.0
+US-SD1,Shatto Ditch Paired Cropland - Site 1 (Corn/Soy; No Cover Crops),CRO,2023.0,2025.0
+US-SD2,Shatto Ditch Paired Cropland - Site 2 (Corn/Soy; Cover Crops),CRO,2023.0,2025.0
+US-Slt,Silas Little- New Jersey,DBF,2005.0,2022.0
+US-TKs,Toolik Shrub Tundra,CSH,2018.0,2025.0
+US-TLR,Timberlake Observatory for Wetland Restoration (TOWeR),MF,2024.0,2024.0
+US-Uaf,"University of Alaska, Fairbanks",ENF,2003.0,2025.0
+US-UC1,LTAR UCB (Upper Chesapeake Bay) EC1,CVM,2019.0,2024.0
+US-UC2,LTAR UCB (Upper Chesapeake Bay) EC2,CVM,2019.0,2024.0
+US-UR0,Baggs - UCRB,GRA,,
+US-UR1,Boulder - UCRB,GRA,,
+US-UR2,Cora - UCRB,GRA,,
+US-UR3,Ft. Bridger - UCRB,GRA,,
+US-UR4,Gunnison - UCRB,GRA,,
+US-UR5,La Plata - UCRB,CRO,,
+US-UR6,Napi - UCRB,CRO,,
+US-UR7,Olathe - UCRB,GRA,,
+US-UR8,Yellow Jacket - UCRB,CRO,,
+US-UR9,Farson - UCRB,CRO,,
+US-UTB,UFLUX Bonneville Salt Flats,BSV,2021.0,2023.0
+US-UTD,UFLUX Dugout Ranch,CRO,2023.0,2024.0
+US-UTE,UFLUX Escalante,CRO,2024.0,2025.0
+US-UTG,UFLUX Green River,CRO,,
+US-UTJ,UFLUX Bluff,CRO,2024.0,2025.0
+US-UTL,UFLUX Pelican Lake,CRO,2024.0,2025.0
+US-UTM,UFLUX Matheson,WET,2022.0,2024.0
+US-UTP,UFLUX Great Salt Lake Phragmites,WET,2024.0,2024.0
+US-UTV,UFLUX Desert View,CRO,2023.0,2025.0
+US-UTW,UFLUX Wellington,CRO,2021.0,2024.0
+US-VT1,Vermillion Tributary Paired Cropland – Site 1 (Corn/Soy; No Cover Crops),CRO,2023.0,2025.0
+US-VT2,Vermillion Tributary Paired Cropland – Site 2 (Corn/Soy; Cover Crops),CRO,2023.0,2025.0
+US-WCr,Willow Creek,DBF,1999.0,2025.0
+US-xAB,NEON Abby Road (ABBY),ENF,2019.0,2024.0
+US-xAE,NEON Klemme Range Research Station (OAES),GRA,2019.0,2024.0
+US-xBA,NEON Barrow Environmental Observatory (BARR),WET,2019.0,2024.0
+US-xBL,NEON Blandy Experimental Farm (BLAN),DBF,2019.0,2024.0
+US-xBN,NEON Caribou Creek - Poker Flats Watershed (BONA),ENF,2019.0,2024.0
+US-xBR,NEON Bartlett Experimental Forest (BART),DBF,2019.0,2024.0
+US-xCL,NEON LBJ National Grassland (CLBJ),GRA,2019.0,2024.0
+US-xCP,NEON Central Plains Experimental Range (CPER),GRA,2019.0,2024.0
+US-xDC,NEON Dakota Coteau Field School (DCFS),GRA,2019.0,2024.0
+US-xDJ,NEON Delta Junction (DEJU),ENF,2019.0,2024.0
+US-xDL,NEON Dead Lake (DELA),MF,2019.0,2024.0
+US-xDS,NEON Disney Wilderness Preserve (DSNY),CVM,2019.0,2024.0
+US-xGR,"NEON Great Smoky Mountains National Park, Twin Creeks (GRSM)",DBF,2019.0,2024.0
+US-xHA,NEON Harvard Forest (HARV),DBF,2019.0,2024.0
+US-xHE,NEON Healy (HEAL),OSH,2019.0,2024.0
+US-xJE,NEON Jones Ecological Research Center (JERC),ENF,2019.0,2024.0
+US-xJR,NEON Jornada LTER (JORN),OSH,2019.0,2024.0
+US-xKA,NEON Konza Prairie Biological Station - Relocatable (KONA),GRA,2019.0,2024.0
+US-xKZ,NEON Konza Prairie Biological Station (KONZ),GRA,2019.0,2024.0
+US-xLE,NEON Lenoir Landing (LENO),DBF,2019.0,2024.0
+US-xMB,NEON Moab (MOAB),OSH,2019.0,2024.0
+US-xML,NEON Mountain Lake Biological Station (MLBS),DBF,2019.0,2024.0
+US-xNG,NEON Northern Great Plains Research Laboratory (NOGP),GRA,2019.0,2024.0
+US-xNQ,NEON Onaqui-Ault (ONAQ),OSH,2019.0,2024.0
+US-xNW,NEON Niwot Ridge Mountain Research Station (NIWO),ENF,2019.0,2024.0
+US-xPU,NEON Pu'u Maka'ala Natural Area Reserve (PUUM),EBF,2019.0,2024.0
+US-xRM,"NEON Rocky Mountain National Park, CASTNET (RMNP)",ENF,2019.0,2024.0
+US-xRN,NEON Oak Ridge National Lab (ORNL),DBF,2019.0,2024.0
+US-xSB,NEON Ordway-Swisher Biological Station (OSBS),ENF,2019.0,2024.0
+US-xSC,NEON Smithsonian Conservation Biology Institute (SCBI),DBF,2019.0,2024.0
+US-xSE,NEON Smithsonian Environmental Research Center (SERC),DBF,2019.0,2024.0
+US-xSJ,NEON San Joaquin Experimental Range (SJER),SAV,2019.0,2024.0
+US-xSL,"NEON North Sterling, CO (STER)",CRO,2019.0,2024.0
+US-xSP,NEON Soaproot Saddle (SOAP),ENF,2019.0,2024.0
+US-xSR,NEON Santa Rita Experimental Range (SRER),OSH,2019.0,2024.0
+US-xST,NEON Steigerwaldt Land Services (STEI),DBF,2019.0,2024.0
+US-xTA,NEON Talladega National Forest (TALL),ENF,2019.0,2024.0
+US-xTE,NEON Lower Teakettle (TEAK),ENF,2019.0,2024.0
+US-xTL,NEON Toolik (TOOL),WET,2019.0,2024.0
+US-xTR,NEON Treehaven (TREE),DBF,2019.0,2024.0
+US-xUK,NEON The University of Kansas Field Station (UKFS),DBF,2019.0,2024.0
+US-xUN,NEON University of Notre Dame Environmental Research Center (UNDE),MF,2019.0,2024.0
+US-xWD,NEON Woodworth (WOOD),GRA,2019.0,2024.0
+US-xWR,NEON Wind River Experimental Forest (WREF),ENF,2019.0,2024.0
+US-xYE,NEON Yellowstone Northern Range (Frog Rock) (YELL),ENF,2019.0,2024.0
+US-YK1,"Yukon-Kuskokwim Delta, Izaviknek-Kingaglia uplands, Burned 2015",WET,2019.0,2025.0
+US-YK2,"Yukon-Kuskokwim Delta, Izaviknek-Kingaglia uplands, Unburned",WET,2019.0,2025.0
+AR-CCg,Carlos Casares grassland,GRA,2018.0,2024.0
+BR-ITA,MataFLUX: Multi-species tree restoration planting,EBF,2020.0,2024.0
+CA-ARB,Attawapiskat River Bog,WET,2011.0,2024.0
+CA-ARF,Attawapiskat River Fen,WET,2011.0,2024.0
+CA-Ca3,British Columbia - Pole sapling Douglas-fir stand,ENF,2001.0,2024.0
+CA-DB2,Delta Burns Bog 2,WET,2019.0,2024.0
+CA-DBB,Delta Burns Bog,WET,2015.0,2024.0
+CA-DSM,Delta Salt Marsh,WET,2021.0,2024.0
+CA-Mtk,Mittimatalik (Pond Inlet) Tundra,GRA,2024.0,2024.0
+CA-PB1,Polar Bear 1 - Peat Plateau,WET,2016.0,2024.0
+CA-PB2,Polar Bear 2 - Fen,WET,2017.0,2024.0
+CA-RBM,Richmond Brackish Marsh,WET,2022.0,2024.0
+CA-SCC,Scotty Creek Landscape,ENF,2013.0,2024.0
+CL-SDP,Senda Darwin Peatland,WET,2014.0,2021.0
+US-A37,ARM-SGP-Waukomis,CVM,2024.0,2024.0
+US-A39,ARM-SGP-Morrison,CRO,2024.0,2024.0
+US-Aud,Audubon Research Ranch,GRA,2002.0,2024.0
+US-Bar,Bartlett Experimental Forest,DBF,2004.0,2023.0
+US-BWb,INFLUX - Montgomery County pasture site,GRA,,
+US-CPF,Cameron Peak,ENF,,
+US-CU1,UIC Plant Research Laboratory Chicago,URB,,
+US-Cwt,Coweeta,DBF,2011.0,2024.0
+US-DBk,Berkeley Way West,URB,,
+US-DFC,"US Dairy Forage Research Center, Prairie du Sac",CRO,2018.0,2024.0
+US-EDN,Eden Landing Ecological Reserve,WET,2018.0,2024.0
+US-Esm,Everglades (short hydroperiod marsh),WET,2008.0,2024.0
+US-Fo1,Flux Observations of Carbon from an Airborne Laboratory (FOCAL) Campaign Site 1,WET,2013.0,2024.0
+US-Fo2,Flux Observations of Carbon from an Airborne Laboratory (FOCAL) Campaign Site 2,WET,2023.0,2024.0
+US-GCE,Georgia Coastal Ecosystems LTER Flux Tower,WET,,
+US-Ha3,Harvard Forest Beaver Swamp,WET,,
+US-HB1,North Inlet Crab Haul Creek,WET,2018.0,2024.0
+US-HB3,Hobcaw Barony Longleaf Pine Restoration,ENF,2019.0,2024.0
+US-HB4,Minim Creek Brackish Impoundment,WET,2020.0,2024.0
+US-HRA,Humnoke Farm Rice Field – Field A,CRO,2015.0,2024.0
+US-HRC,Humnoke Farm Rice Field – Field C,CRO,2015.0,2024.0
+US-IAB,Iowa State University NE tower,CRO,2019.0,2024.0
+US-IAC,Iowa State University SE tower,CRO,2019.0,2024.0
+US-IAM,Iowa State University Miscanthus,CRO,2019.0,2024.0
+US-INc,INFLUX - Downtown Indianapolis (Site-3),URB,,
+US-INg,INFLUX - Wayne Twp Comm (Site-7),URB,,
+US-MN1,"Morris: Corn-Soybean with Cover Crops, Strip Tillage",CRO,2017.0,2024.0
+US-MN2,"Morris: Corn-Soybean-Wheat with Cover Crops, Minimal Tillage",CRO,2017.0,2024.0
+US-MN3,"Morris: Corn-Soybean, Conventional Tillage",CRO,2020.0,2024.0
+US-MtB,Mt Bigelow,ENF,2009.0,2024.0
+US-Pnp,"Lake Mendota, Picnic Point Site",WAT,2016.0,2022.0
+US-RGB,Butte County Rice Farm,CRO,2021.0,2024.0
+US-RGW,Desha County Rice Farm,CRO,2022.0,2024.0
+US-Rpf,Poker Flat Research Range: Succession from fire scar to deciduous forest,DBF,2008.0,2024.0
+US-SB1,Sweet Briar Land-Atmosphere Research Station,ENF,,
+US-UiA,University of Illinois Switchgrass,CRO,2008.0,2024.0
+US-UiB,University of Illinois Miscanthus,CRO,2008.0,2024.0
+US-UiC,University of Illinois Maize-Soy,CRO,2008.0,2024.0
+US-UiD,University of Illinois Restored Native Prairie,GRA,2008.0,2024.0
+US-UiE,University of Illinois Sorghum-Soy,CRO,2018.0,2024.0
+CA-EM1,Newdale Manitoba,WET,2021.0,2023.0
+CA-EM2,Shoal Lake Manitoba,WET,2021.0,2023.0
+CA-LU1,Steen River,OSH,2020.0,2023.0
+CA-LU2,Lutose,OSH,2020.0,2023.0
+CA-TP1,Ontario - Turkey Point 2002 Plantation White Pine,ENF,2002.0,2023.0
+CA-TP3,Ontario - Turkey Point 1974 Plantation White Pine,ENF,2002.0,2023.0
+CA-TP4,Ontario - Turkey Point 1939 Plantation White Pine,ENF,2002.0,2023.0
+CA-TPA,Ontario Turkey Point Observatory Agricultural Site,CRO,2020.0,2023.0
+CA-TPD,Ontario - Turkey Point Mature Deciduous,DBF,2012.0,2023.0
+US-AMS,Argonne Testbed for Multiscale Observational Science (ATMOS),GRA,,
+US-BWa,INFLUX - NIST Turfgrass Site,URB,,
+US-CLN,Coles Farm North,CRO,,
+US-CS6,Central Sands Irrigated Agricultural Field,CRO,2022.0,2023.0
+US-CS8,Central Sands Irrigated Agricultural Field,CRO,2023.0,2023.0
+US-DS2,Staten Corn 2,CRO,2020.0,2023.0
+US-EA5,Uvalde Ranch Mesquite Woodland,CSH,2021.0,2022.0
+US-EML,"Eight Mile Lake Permafrost thaw gradient, Healy Alaska.",OSH,2008.0,2023.0
+US-EvM,Everglades Saltwater intrusion marsh,WET,2020.0,2023.0
+US-INj,INFLUX - Agricultural Site East of Indianapolis (Site-9b),CRO,,
+US-LA2,Salvador WMA Freshwater Marsh,WET,2011.0,2023.0
+US-LA3,Barataria Bay Saline Marsh,WET,2019.0,2023.0
+US-LMA,Mississippi ARS Arant ASP,CRO,,
+US-Me7,Metolius Low Burn Severity Subcanopy,ENF,2022.0,2023.0
+US-NGB,NGEE Arctic Barrow,SNO,2012.0,2023.0
+US-NGC,NGEE Arctic Council,GRA,2017.0,2023.0
+US-PLo,Plum Island Oligohaline Marsh,WET,2022.0,2023.0
+US-Rls,RCEW Low Sagebrush,CSH,2014.0,2023.0
+US-Rms,RCEW Mountain Big Sagebrush,CSH,2014.0,2023.0
+US-Rwf,RCEW Upper Sheep Prescibed Fire,CSH,2014.0,2023.0
+US-Rws,Reynolds Creek Wyoming big sagebrush,OSH,2014.0,2023.0
+US-Skr,Shark River Slough (Tower SRS-6)  Everglades,EBF,,
+US-TaS,Taylor Slough/Panhandle,WET,2017.0,2023.0
+US-Tw1,Twitchell Wetland West Pond,WET,2011.0,2023.0
+US-UiF,University of Illinois Miscanthus 2,CRO,2018.0,2023.0
+US-UiG,University of Illinois Maize-Soy 2,CRO,2018.0,2023.0
+US-UTN,UFLUX Nephi,CRO,,
+US-YNS,North Star Yedoma,GRA,,
+BR-Xpw,XomanoFlux,GRA,2017.0,2022.0
+CL-SDF,Senda Darwin Forest,EBF,2014.0,2021.0
+PE-QFR,Quistococha Forest Reserve,WET,2018.0,2022.0
+US-A10,ARM-NSA-Barrow,BSV,2011.0,2022.0
+US-Akn,Savannah River Site,MF,2011.0,2022.0
+US-CS2,Tri county school Pine Forest,ENF,2018.0,2022.0
+US-GL1,Stannard Rock,WAT,2008.0,2022.0
+US-INi,INFLUX - Agricultural Site East of Indianapolis (Site-9a),CRO,,
+US-Jo1,Jornada Experimental Range Bajada Site,OSH,2010.0,2022.0
+US-KS4,Kennedy Space Center (Spartina marsh),WET,,
+US-OPE,Optimizing Production Inputs for Economic and Environmental Enhancement (OPE3),CRO,2022.0,2022.0
+US-PAS,"Florida, Paspalum notatum pasture",GRA,2021.0,2022.0
+US-Prr,Poker Flat Research Range Black Spruce Forest,ENF,2010.0,2022.0
+BR-Sa1,Santarem-Km67-Primary Forest,EBF,2002.0,2011.0
+CA-ER1,Elora Research Station,CRO,2015.0,2021.0
+CL-ACF,Alerce Costero Forest,ENF,2018.0,2020.0
+US-A03,ARM-AMF3-Oliktok,BSV,2015.0,2021.0
+US-CC1,Coloma Corn 1,CRO,,
+US-CC2,Coloma Corn 2,CRO,,
+US-CF1,CAF-LTAR Cook East,CRO,2017.0,2021.0
+US-CF2,CAF-LTAR Cook West,CRO,2017.0,2020.0
+US-CF3,CAF-LTAR Boyd North,CRO,2017.0,2021.0
+US-CF4,CAF-LTAR Boyd South,CRO,2017.0,2021.0
+US-CMW,Charleston Mesquite Woodland,DBF,2001.0,2021.0
+US-CS4,Central Sands Irrigated Agricultural Field,CRO,2020.0,2021.0
+US-CS5,Central Sands Irrigated Agricultural Field,CRO,2021.0,2021.0
+US-DFK,Dairy Forage Research Center - Kernza,CRO,2018.0,2020.0
+US-INn,INFLUX - Agricultural Site West of Indianapolis (Site-14a),CRO,,
+US-INp,INFLUX - Agricultural Site West of Indianapolis (Site-14b) ,CRO,,
+US-KL1,KBS Lux Arbor Reserve Corn,CRO,,
+US-KL2,KBS Lux Arbor Reserve Switchgrass,GRA,,
+US-KL3,KBS Lux Arbor Reserve Prairie,GRA,,
+US-KM1,KBS Marshall Farms Corn,CRO,,
+US-KM2,KBS Marshall Farms Prairie,GRA,,
+US-KM3,KBS Marshall Farms Switchgrass,GRA,,
+US-KM4,KBS Marshall Farms Smooth Brome Grass (Ref),GRA,,
+US-MOz,Missouri Ozark Site,DBF,2004.0,2021.0
+US-MWA,Jackson Agricultural Field,CRO,,
+US-MWF,Kellogg Experimental Forest,MF,,
+US-MWS,Michigan State University Campus Site - Spartans,URB,,
+US-MWU,Battle Creek Area Mathematics and Science Center,URB,,
+US-MWW,Allegan Wetland,WET,,
+US-NC3,NC_Clearcut#3,ENF,2013.0,2021.0
+US-SSH,Susquehanna Shale Hills Critical Zone Observatory,DBF,2016.0,2021.0
+AR-CCa,Carlos Casares agriculture,CRO,2012.0,2020.0
+CA-BOU,Bouleau Peatland,WET,2018.0,2020.0
+CA-KLP,Kinoje Lake Peatland,WET,2011.0,2020.0
+CA-Mer,"Ontario - Eastern Peatland, Mer Bleue",WET,1998.0,2020.0
+US-BRG,Bayles Road Grassland Tower,GRA,2017.0,2020.0
+US-CLF,Cole Farm,CVM,2017.0,2020.0
+US-CS3,Central Sands Irrigated Agricultural Field,CRO,2019.0,2020.0
+US-DS1,Staten Corn 1,CRO,2018.0,2019.0
+US-Jo2,Jornada Experimental Range Mixed Shrubland,OSH,2010.0,2020.0
+US-LL1,Longleaf Pine - Baker (Mesic site),SAV,,
+US-NYa,NYSM - Voorheesville,CRO,,
+US-NYb,NYSM - Schuylerville,GRA,,
+US-NYc,NYSM - Whitehall,CRO,,
+US-NYd,NYSM - Red Hook,CRO,,
+US-NYe,NYSM - Ontario,CRO,,
+US-NYf,NYSM - Burt,CRO,,
+US-NYg,NYSM - Chazy,CRO,,
+US-NYh,NYSM - Owego,GRA,,
+US-NYj,NYSM - Queens,URB,,
+US-NYk,NYSM - Staten Island,URB,,
+US-NYl,NYSM - Southold,CRO,,
+US-NYm,NYSM - Belleville,CRO,,
+US-NYn,NYSM - Brooklyn,URB,,
+US-NYo,NYSM - Penn Yan,CRO,,
+US-NYp,NYSM - Fredonia,CRO,,
+US-PHM,Plum Island High Marsh,WET,,
+US-SHC,Sagehen Creek Field Station,ENF,2017.0,2020.0
+US-Sne,Sherman Island Restored Wetland,GRA,2016.0,2020.0
+US-Snf,Sherman Barn,GRA,2018.0,2020.0
+US-SP1,Slashpine-Austin Cary- 65yrs nat regen,ENF,2000.0,2020.0
+US-StJ,St Jones Reserve,WET,2015.0,2020.0
+US-TrB,Trout Bog,WAT,,
+US-TrS,Trout Lake Area South Sparkling Bog,WAT,,
+US-Tw5,East Pond Wetland,WET,2018.0,2019.0
+CA-SCB,Scotty Creek Bog,WET,2014.0,2019.0
+US-An1,Anaktuvuk River Severe Burn,OSH,,
+US-An2,Anaktuvuk River Moderate Burn,OSH,,
+US-An3,Anaktuvuk River Unburned,OSH,,
+US-BMM,Bangtail Mountain Meadow,GRA,,
+US-ChR,Chestnut Ridge,DBF,2006.0,2019.0
+US-CS1,Central Sands Irrigated Agricultural Field,CRO,2018.0,2019.0
+US-INa,INFLUX - Cemetery Turfgrass Tower,URB,,
+US-INb,INFLUX - Golf Course,URB,,
+US-INe,INFLUX - Agricultural Site West near Pittsboro,CRO,,
+US-JRn,WV Jacks Run,GRA,,
+US-KFS,Kansas Field Station,GRA,2007.0,2019.0
+US-KLS,Kansas Land Institute,GRA,2012.0,2019.0
+US-Kon,Konza Prairie LTER (KNZ),GRA,2004.0,2019.0
+US-KS3,Kennedy Space Center (salt marsh),WET,2018.0,2018.0
+US-Mi1,LTAR UCB (Upper Chesapeake Bay) Miscanthus 1,CVM,,
+US-Mi3,LTAR UCB (Upper Chesapeake Bay) Miscanthus 3,CVM,,
+US-PFb,NW1 Pine-1 CHEESEHEAD 2019,ENF,2019.0,2019.0
+US-PFc,NW2 Aspen-1 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFd,NW3 Tussock-1 CHEESEHEAD 2019,WET,2019.0,2019.0
+US-PFe,NW4 Lake-1 CHEESEHEAD 2019,WAT,2019.0,2019.0
+US-PFf,NW5 Grass-1 CHEESEHEAD 2019,GRA,2019.0,2019.0
+US-PFg,NE1 Pine-2 CHEESEHEAD 2019,ENF,2019.0,2019.0
+US-PFh,NE2 Pine-3 CHEESEHEAD 2019,ENF,2019.0,2019.0
+US-PFi,NE3 Hardwood-1 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFj,NE4 Maple-1 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFk,SW1 Aspen-2 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFL,SW2 Aspen-3 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFm,SW3 Hardwood-2 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFn,SW4 Hardwood-3 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFo,SE1 Lake-2 CHEESEHEAD 2019,WAT,,
+US-PFp,SE2 Hardwood-4 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFq,SE3 Aspen-4 CHEESEHEAD 2019,DBF,2019.0,2019.0
+US-PFr,SE4 Tussock-2 CHEESEHEAD 2019,WET,2019.0,2019.0
+US-PFs,SE5 Aspen-5 CHEESEHEAD 2019,DBF,,
+US-PFt,SE6 Pine-4 CHEESEHEAD 2019,ENF,2019.0,2019.0
+AR-Cel,CELPA Mar Chiquita BA,WET,,
+AR-TF1,Rio Moat bog,WET,2016.0,2018.0
+AR-TF2,Rio Pipo bog,WET,2016.0,2018.0
+BR-Ma3,"ZF3, Colosso farm",CVM,2008.0,2018.0
+CA-HPC,Havikpak Creek,ENF,2018.0,2018.0
+CA-SMC,Smith Creek,ENF,2018.0,2018.0
+CR-Fsc,Filadelfia sugar cane cropland,CRO,2015.0,2018.0
+CR-SoC,Soltis Center,EBF,,
+MX-Aog,Alamos Old-Growth tropical dry forest,DBF,2016.0,2018.0
+MX-PMm,Puerto Morelos mangrove,WET,2017.0,2018.0
+US-Act,Acton Lake Flux Tower Site,WAT,,
+US-Hn2,Hanford 100H grassland,GRA,2015.0,2018.0
+US-Hn3,Hanford 100H sagebrush,OSH,2017.0,2018.0
+US-HWB,USDA ARS Pasture Sytems and Watershed Management Research Unit- Hawbecker Site,CVM,2015.0,2018.0
+US-IB1,Fermi National Accelerator Laboratory- Batavia (Agricultural site),CRO,,
+US-IB2,Fermi National Accelerator Laboratory- Batavia (Prairie site),GRA,,
+US-INd,INFLUX - Agricultural Site East near Pittsboro,CRO,,
+US-Men,"Lake Mendota, Center for Limnology Site",WAT,,
+US-SRS,Santa Rita Savanna,WSA,2011.0,2018.0
+US-Tur,Turner Ranch,GRA,,
+US-Tw3,Twitchell Alfalfa,CRO,2013.0,2018.0
+BR-Npw,Northern Pantanal Wetland,WSA,2013.0,2017.0
+CA-TVC,Trail Valley Creek,OSH,2017.0,2017.0
+MX-EMg,El Mogor,CSH,,
+PA-Bar,Barro Colorado Island,EBF,,
+US-A32,ARM-SGP Medford hay pasture,GRA,2015.0,2017.0
+US-A74,ARM SGP milo field,CRO,2016.0,2017.0
+US-ADR,Amargosa Desert Research Site (ADRS),BSV,2011.0,2017.0
+US-ASH,USSL San Joaquin Valley Almond High Salinity,DBF,2016.0,2016.0
+US-ASL,USSL San Joaquin Valley Almond Low Salinity,DBF,,
+US-ASM,USSL San Joaquin Valley Almond Medium Salinity,DBF,2016.0,2016.0
+US-Cst,Crossett Experimental Forest,ENF,2013.0,2017.0
+US-DPW,Disney Wilderness Preserve Wetland,WET,2013.0,2016.0
+US-LL2,Longleaf Pine - Dubignion (Intermediate site),SAV,,
+US-LL3,Longleaf Pine - Red Dirt (Xeric site),SAV,,
+US-Mi2,LTAR UCB (Upper Chesapeake Bay) Miscanthus 2,CVM,,
+US-MVF,Montana Vaughn Fallow,CRO,,
+US-MVW,Montana Vaughn Wheat,CRO,,
+US-PSH,USSL San Joaquin Valley Pistachio High,DBF,2016.0,2016.0
+US-PSL,USSL San Joaquin Valley Pistachio Low,DBF,2016.0,2016.0
+US-Srr,Suisun marsh - Rush Ranch,WET,2014.0,2017.0
+US-Twt,Twitchell Island,CRO,2009.0,2017.0
+BR-Ma2,Manaus - ZF2 K34,EBF,1999.0,2016.0
+BR-SM1,Cachoeira do Sul Rice Paddy,CRO,2015.0,2016.0
+CA-MR3,Mattheis Ranch - E3 South,GRA,,
+CA-MR5,Mattheis Ranch - E5 North,GRA,,
+US-CZ2,"Sierra Critical Zone, Sierra Transect, Ponderosa Pine Forest, Soaproot Saddle",ENF,,
+US-CZ3,"Sierra Critical Zone, Sierra Transect, Sierran Mixed Conifer, P301",ENF,,
+US-CZ4,"Sierra Critical Zone, Sierra Transect, Subalpine Forest, Shorthair",ENF,,
+US-Ivo,Ivotuk,WET,,
+US-MC2,"Creston, Montana pivot-irrigated spring wheat 2",CRO,,
+US-MH2,"Huntley, Montana irrigated barley site 2",CRO,,
+US-MSR,Montana Sun River winter wheat ,CRO,,
+US-ORv,Olentangy River Wetland Research Park,WET,2011.0,2016.0
+US-RC1,Cook Agronomy Farm - No Till,CRO,2011.0,2016.0
+US-RC2,Cook Agronomy Farm - Conventional Till,CRO,2012.0,2016.0
+US-RC3,WSU Lind Dryland Research Station,CRO,2012.0,2016.0
+US-RC4,Moscow Mountain on-farm site,CRO,2012.0,2016.0
+US-Ro1,Rosemount- G21,CRO,2004.0,2016.0
+US-Ro2,Rosemount- C7,CRO,2008.0,2016.0
+US-SCg,Southern California Climate Gradient - Grassland,GRA,,
+US-SCs,Southern California Climate Gradient - Coastal Sage,OSH,,
+US-SCw,Southern California Climate Gradient - Pinyon/Juniper Woodland,OSH,,
+AR-Rom,Romano Mar Chiquita BA,WET,,
+BR-CST,Caatinga Serra Talhada,DNF,2014.0,2015.0
+US-ABa,Archbold grazed seminative pasture,GRA,2013.0,2015.0
+US-ABb,Archbold ungrazed seminative pasture,GRA,2013.0,2015.0
+US-ABc,Archbold grazed improved pasture,GRA,2013.0,2015.0
+US-ABd,Archbold ungrazed improved pasture,GRA,2013.0,2015.0
+US-ABe,Archbold Ungrazed Wetland,WET,2013.0,2015.0
+US-Bsg,Burns Sagebrush,OSH,,
+US-MC1,"Creston, Montana pivot-irrigated spring wheat",CRO,,
+US-MH1,"Huntley, Montana irrigated barley site 1",CRO,,
+US-RC5,Moses Lake on-farm site,CRO,2013.0,2015.0
+US-SCf,Southern California Climate Gradient - Oak/Pine Forest,MF,,
+US-Wgr,Willamette Grass,CRO,,
+US-Wpp,Willamette Poplar,DBF,,
+US-Wrc,Wind River Crane Site,ENF,,
+US-Wwt,Willamette Wheat,CRO,,
+CA-Gro,"Ontario - Groundhog River, Boreal Mixedwood Forest",MF,2003.0,2014.0
+US-DPP,Disney Wilderness Preserve Pine Flatwoods,ENF,,
+US-Fcr,Cascaden Ridge Fire Scar,OSH,2011.0,2014.0
+US-Mj1,Montana Judith Basin wheat field,CRO,,
+US-Mj2,Montana Judith Basin summer fallow field,CRO,,
+US-SCd,Southern California Climate Gradient - Sonoran Desert,BSV,,
+US-Snd,Sherman Island,GRA,,
+US-SRC,Santa Rita Creosote,OSH,2008.0,2014.0
+US-SuM,Maui Sugarcane Middle,CRO,,
+US-SuS,Maui Sugarcane Lee/Sheltered,CRO,,
+US-UM3,Douglas Lake,WAT,2013.0,2014.0
+AR-Bal,Balcarce BA,CRO,2012.0,2013.0
+US-CPk,Chimney Park,ENF,,
+US-CRT,Curtice Walter-Berger cropland,CRO,2011.0,2013.0
+US-INf,INFLUX - East 21st St (Site 2),URB,,
+US-Oho,Oak Openings,DBF,2004.0,2013.0
+US-SuW,Maui Sugarcane Windy,CRO,,
+US-Tw2,Twitchell Corn,CRO,2012.0,2013.0
+US-WPT,Winous Point North Marsh,WET,2011.0,2013.0
+MX-Ray,"Rayon, monsoon subtropical shrubland",WSA,,
+US-AR1,ARM USDA UNL OSU Woodward Switchgrass 1,GRA,2009.0,2012.0
+US-AR2,ARM USDA UNL OSU Woodward Switchgrass 2,GRA,2009.0,2012.0
+US-Dia,Diablo,GRA,,
+US-FR3,Freeman Ranch- Woodland,CSH,,
+US-LA1,Pointe-aux-Chenes Brackish Marsh,WET,,
+US-NC1,NC_Clearcut,ENF,2005.0,2012.0
+CA-CF2,Churchill Fen Site 2,WET,2008.0,2011.0
+CA-MA1,Manitoba Agricultural Site 1,CRO,2009.0,2011.0
+CA-MA2,Manitoba Agricultural Site 2,CRO,2009.0,2011.0
+CA-MA3,Manitoba Agricultural Site 3,GRA,2009.0,2011.0
+US-Br1,Brooks Field Site 10- Ames,CRO,,
+US-Br3,Brooks Field Site 11- Ames,CRO,,
+US-MRf,Mary's River (Fir) site,ENF,,
+BR-Ji3,Ji-Paraná/RO - Reserva Biológica do Jaru (RBJ),EBF,2004.0,2010.0
+CA-Ca1,British Columbia - 1949 Douglas-fir stand,ENF,1997.0,2010.0
+CA-Ca2,British Columbia - Clearcut Douglas-fir stand (harvested winter 1999/2000),ENF,2000.0,2010.0
+CA-Oas,"Saskatchewan - Western Boreal, Mature Aspen",DBF,,
+CA-Obs,"Saskatchewan - Western Boreal, Mature Black Spruce",ENF,,
+CA-Ojp,"Saskatchewan - Western Boreal, Mature Jack Pine",ENF,1999.0,2010.0
+CA-Qc2,Quebec - 1975 Harvested Black Spruce (HBS75),MF,2007.0,2010.0
+CA-Qcu,"Quebec - Eastern Boreal, Black Spruce/Jack Pine Cutover",ENF,,
+CA-Qfo,"Quebec - Eastern Boreal, Mature Black Spruce",ENF,2003.0,2010.0
+CA-SJ1,"Saskatchewan - Western Boreal, Jack Pine forest harvested in 1994",ENF,,
+CA-SJ2,"Saskatchewan - Western Boreal, Jack Pine forest harvested in 2002",ENF,2003.0,2008.0
+CA-SJ3,"Saskatchewan - Western Boreal, Jack Pine forest harvested in 1975 (BOREAS Young Jack Pine)",ENF,,
+US-Bkg,Brookings,GRA,,
+US-CaV,Canaan Valley,GRA,,
+US-Fmf,Flagstaff - Managed Forest,ENF,2005.0,2010.0
+US-Fuf,Flagstaff - Unmanaged Forest,ENF,2005.0,2010.0
+US-Fwf,Flagstaff - Wildfire,GRA,2005.0,2010.0
+US-Lin,Lindcove Orange Orchard,CRO,2009.0,2010.0
+US-SP3,Slashpine-Donaldson-mid-rot- 12yrs,ENF,,
+CA-WP1,"Alberta - Western Peatland - LaBiche River,Black Spruce/Larch Fen",WET,,
+US-Ctn,Cottonwood,GRA,,
+US-KUT,KUOM Turfgrass Field,GRA,,
+US-Me3,Metolius-second young aged pine,ENF,2004.0,2009.0
+US-SdH,Nebraska SandHills Dry Valley,GRA,,
+US-SFP,Sioux Falls Portable,CRO,,
+US-Sta,Saratoga,OSH,2005.0,2009.0
+CA-CF1,Churchill Fen Site 1,WET,2007.0,2008.0
+CA-Let,Alberta - Mixed Grass Prairie,GRA,,
+CA-Man,Manitoba - Northern Old Black Spruce (former BOREAS Northern Study Area),ENF,1994.0,2008.0
+CA-TP2,Ontario - Turkey Point 1989 Plantation White Pine,ENF,2002.0,2007.0
+MX-Lpa,La Paz,OSH,,
+MX-Tes,"Tesopaco, secondary tropical dry forest",DBF,2004.0,2008.0
+US-Blk,Black Hills,ENF,,
+US-Bo1,Bondville,CRO,,
+US-Bo2,Bondville (companion site),CRO,,
+US-Dix,Fort Dix,MF,2005.0,2008.0
+US-Dk1,Duke Forest-open field,GRA,2001.0,2008.0
+US-Dk2,Duke Forest-hardwoods,DBF,2001.0,2008.0
+US-Dk3,Duke Forest - loblolly pine,ENF,2001.0,2008.0
+US-FPe,Fort Peck,GRA,,
+US-FR2,Freeman Ranch- Mesquite Juniper,WSA,,
+US-SP2,"Slashpine-Mize-clearcut-3yr,regen",ENF,,
+US-Wdn,Walden,OSH,,
+US-Blo,Blodgett Forest,ENF,,
+US-Brw,Barrow,WET,,
+US-Cop,Corral Pocket,GRA,2001.0,2007.0
+US-LS1,San Pedro River Lewis Springs Sacaton Grassland,GRA,2003.0,2007.0
+US-LS2,San Pedro River Lewis Springs Savanna,SAV,2003.0,2007.0
+US-Ro3,Rosemount- G19,CRO,2004.0,2007.0
+US-Rwe,RCEW Reynolds Mountain East,CSH,2003.0,2007.0
+US-WBW,Walker Branch Watershed,DBF,,
+CA-SF1,"Saskatchewan - Western Boreal, forest burned in 1977",ENF,2003.0,2006.0
+CA-SF2,"Saskatchewan - Western Boreal, forest burned in 1989",ENF,2001.0,2005.0
+CA-SF3,"Saskatchewan - Western Boreal, forest burned in 1998",OSH,2001.0,2006.0
+CA-WP2,Alberta - Western Peatland - Poor Fen (Sphagnum moss),WET,,
+CA-WP3,Alberta - Western Peatland - Rich Fen  (Carex),WET,,
+US-ARb,ARM Southern Great Plains burn site- Lamont,GRA,2005.0,2006.0
+US-ARc,ARM Southern Great Plains control site- Lamont,GRA,2005.0,2006.0
+US-Atq,Atqasuk,WET,,
+US-GBT,GLEES Brooklyn Tower,ENF,,
+US-Goo,Goodwin Creek,GRA,,
+US-KS2,Kennedy Space Center (scrub oak),CSH,2003.0,2006.0
+US-SO2,Sky Oaks- Old Stand,CSH,,
+US-SO3,Sky Oaks- Young Stand,CSH,,
+US-SO4,Sky Oaks- New Stand,CSH,,
+CA-Cha,New Brunswick - Charlie Lake site 01 (immature balsam fir forest to be thinned in year 3),MF,,
+CA-Na1,New Brunswick - 1967 Balsam Fir - Nashwaak Lake Site 01 (Mature balsam fir forest),ENF,2003.0,2005.0
+CA-NS1,UCI-1850 burn site,ENF,2001.0,2005.0
+CA-NS2,UCI-1930 burn site,ENF,2001.0,2005.0
+CA-NS3,UCI-1964 burn site,ENF,2001.0,2005.0
+CA-NS4,UCI-1964 burn site wet,ENF,2001.0,2005.0
+CA-NS5,UCI-1981 burn site,ENF,2001.0,2005.0
+CA-NS6,UCI-1989 burn site,OSH,2001.0,2005.0
+CA-NS7,UCI-1998 burn site,OSH,2001.0,2005.0
+CA-NS8,UCI-2003 burn site,ENF,,
+US-Cms,Central Marsh,WET,1999.0,2005.0
+US-LPH,Little Prospect Hill,DBF,,
+US-Me1,Metolius - Eyerly burn,ENF,2004.0,2005.0
+US-Wi4,Mature red pine (MRP),ENF,2002.0,2005.0
+US-Wi7,Red pine clearcut (RPCC),OSH,2005.0,2005.0
+US-Wi9,Young Jack pine (YJP),ENF,2004.0,2005.0
+BR-Sa3,Santarem-Km83-Logged Forest,EBF,2000.0,2004.0
+US-Bn1,"Bonanza Creek, 1920 Burn site near Delta Junction",ENF,,
+US-Bn2,"Bonanza Creek, 1987 Burn site near Delta Junction",DBF,,
+US-Bn3,"Bonanza Creek, 1999 Burn site near Delta Junction",OSH,,
+US-GMF,Great Mountain Forest,MF,,
+US-Wi3,Mature hardwood (MHW),DBF,2002.0,2004.0
+US-Wi5,Mixed young jack pine (MYJP),ENF,2004.0,2004.0
+US-Wlr,Walnut River Watershed (Smileyburg),GRA,,
+US-KS1,Kennedy Space Center (slash pine),ENF,2002.0,2003.0
+US-NMj,Northern Michigan Jack Pine Stand,ENF,,
+US-Wi1,Intermediate hardwood (IHW),DBF,2003.0,2003.0
+US-Wi2,Intermediate red pine (IRP),ENF,,
+US-Wi6,Pine barrens #1 (PB1),OSH,2002.0,2003.0
+US-Me5,Metolius-first young aged pine,ENF,2000.0,2002.0
+US-Wi0,Young red pine (YRP),ENF,2002.0,2002.0
+US-Wi8,Young hardwood clearcut (YHW),DBF,2002.0,2002.0
+US-Pon,Ponca City,CRO,,
+US-Shd,Shidler- Oklahoma,GRA,,
+CR-Lse,La Selva,EBF,,
+US-LWW,Little Washita Watershed,GRA,,
+US-SP4,Slashpine-Rayonier-mid-rot- 12yrs,ENF,,
+US-Sag,Sag River,WET,1996.0,1996.0
+US-HVa,Happy Valley,WET,,
+US-HVs,Happy Valley Wet Sedge Tundra,WET,1995.0,1995.0
+US-Upa,Upad,WET,,
+BR-BNT,BIONTE,EBF,,
+BR-Cax,"CAX, FLONA Caxiuanã micromet tower",EBF,,
+BR-CMT,Capuaba farm Mato Grosso,CRO,,
+BR-Cui,Micrometeorological studies project in Amazonian mangroves,WET,,
+BR-CUP,Cupari Tapajos National Forest,DBF,,
+BR-IAB,Instituto Arruda Botelho - Wooded Cerrado and Mixed Agriculture,WSA,,
+BR-Ji1,Fazenda Nossa Senhora (FNS),GRA,,
+BR-Moj,"Moju/PA, Commercial oil palm plantation",CVM,,
+BR-PRS,Paraíso do Sul,CRO,,
+BR-SGC,"São Gabriel da Cachoeira (Balaio Indigenous Reserve, Pico da Neblina National Park)",EBF,,
+BR-SM2,Pedras Altas Grassland,GRA,,
+BR-SM3,Santa Maria Grassland,CRO,,
+BR-SP1,Southern Pantanal Wetland,WSA,,
+CA-BSM,Black Spruce Moss Forest,ENF,,
+CA-CQ1,Québec. Carbonique1 - Lac Saint-Pierre Disturbed Marsh,CRO,,
+CA-CQ2,Québec. Carbonique2 - Natural Lac-à-la-Tortue Open Bog,WET,,
+CA-CQ3,Québec. Carbonique3 - Natural Lac-à-la-Tortue Forested bog,WET,,
+CA-CQ4,Québec. Carbonique4 - Montérégie transformed forested peatland,CRO,,
+CA-CQA,Québec. Carbonique - Lac Saint Pierre Restored Marsh,WET,,
+CA-CRB,Carberry,CRO,,
+CA-DL1,Daring Lake - Mixed Tundra,OSH,,
+CA-DL2,Daring Lake - Fen,WET,,
+CA-EM3,Oak Hammock Marsh Manitoba,WET,,
+CA-ER2,Elora Research Station,CRO,,
+CA-IQT,Iqaluit Tundra,GRA,,
+CA-KT1,Kenton - Field 1,CRO,,
+CA-KT2,Kenton - Field 2,CRO,,
+CA-LuM,Luther Marsh Wildlife Management Area,WET,,
+CA-RPn,Robinsons_Natural_Bog_NL,OSH,,
+CA-RPp,Robinsons_Peatland_Pasture_NL,OSH,,
+CA-ST1,South Tobacco Creek - Field 1,CRO,,
+CA-ST2,South Tobacco Creek - Field 2,CRO,,
+CL-FJS,Fray Jorge Shrubland,OSH,,
+CL-OPP,Omora Park Peatland,WET,,
+CO-GV1,Guatavita Station 1,WET,,
+CO-GV2,Guatavita Station 2,WET,,
+CR-Dos,La Selva T2,EBF,,
+CR-Nmr,Nicoya melon-rice cropland,CRO,,
+MX-Asf,Alamos Mid-Secondary tropical dry forest,DBF,,
+MX-BRN,Bernal,OSH,,
+MX-CHB,Churi-Buffelgrass savanna,SAV,,
+MX-CHN,Natural subtropical semi-arid shrubland,CSH,,
+MX-CLS,"Coastal Lagoon, Gulf of California",WAT,,
+MX-Iit,Instituto de Ingenieria y Tecnologia - UACJ,URB,,
+MX-ISD,San Isidro,OSH,,
+MX-Oak,"Encino, North American monsoon oak savanna",WSA,,
+MX-Sgt,Sonoran short arid Mangrove,WET,,
+MX-VQS,Vaquerías,GRA,,
+PA-Bas,Barro Colorado Island,EBF,,
+PE-AMG,Los Amigos,EBF,,
+PE-BRE,El Breo,EBF,,
+PE-IGP,Observatorio Geofísico de Huancayo del Instituto Geofísico del Perú,GRA,,
+PE-PAN,Panguana,EBF,,
+PE-TNR,Tambopata,MF,,
+US-A12,ARM-SGP-Pawhuska,CVM,,
+US-A14,ARM-SGP-Lamont,CVM,,
+US-A20,ARM-BNF-Courtland,CRO,,
+US-A30,ARM-BNF-Falkville,CRO,,
+US-A31,ARM-SGP-Anthony,GRA,,
+US-A33,ARM-SGP-Newkirk,CVM,,
+US-A38,ARM-SGP-Omega,CVM,,
+US-A40,ARM-BNF-Double Springs,CRO,,
+US-A41,ARM-SGP-Peckham,CVM,,
+US-AaG,Arkansas Grassland,GRA,,
+US-ABf,Archbold BIR Ranch Improved Pasture,GRA,,
+US-AC2,ARM-CRG-Rural,CRO,,
+US-AC3,ARM-CRG-Bay,WAT,,
+US-AC5,ARM-CRG-UrbanNW,URB,,
+US-AC6,ARM-CRG-UrbanSE,URB,,
+US-AEF,NSF ASCEND Engine Fraser Living Laboratory,GRA,,
+US-AF1,MPG - Apricot Lane Farms,CVM,,
+US-AoL,Low Density Apple Orchard,MF,,
+US-AV1,Arva AV1,CRO,,
+US-AV2,Arva AV2,CRO,,
+US-AV3,Arva AV3,CRO,,
+US-AV4,Arva AV4,CRO,,
+US-AV5,Arva AV5,CRO,,
+US-BCM,Blue Cypress Marsh,WET,,
+US-Bd4,Burdette Farm Rice Field - 4N,CRO,,
+US-Bd5,Burdette Farm Rice Field - Seagraves South,CRO,,
+US-Bd6,Burdette Farm Rice - Seagraves North,CRO,,
+US-BdA,Burdette Farm Rice Field - AWD,CRO,,
+US-BdC,Burdette Farm Rice Field - conventional,CRO,,
+US-Beo,Barrow Environmental Observatory (BEO) tower,WET,,
+US-Bes,Barrow-Bes (Biocomplexity Experiment South tower),WET,,
+US-BgC,Big Chico Creek,WSA,,
+US-BNF,ARM Bankhead National Forest Site,MF,,
+US-BQT,Barrow Aquatic Tundra,WET,,
+US-Br2,Brooks Field Site 1011- Ames,CRO,,
+US-BSM,Barnstable Great Marsh,WET,,
+US-BTL,Goldstream Valley Thermokarst Lake,WET,,
+US-BWe,Clifton Park Turfgrass,GRA,,
+US-CN1,Coleman Cattle Farm,GRA,,
+US-CN2,Parrot Farm,GRA,,
+US-CRE,Clark Rice East,CRO,,
+US-CRW,Clark Rice West,CRO,,
+US-CS7,Central Sands Forest,ENF,,
+US-CU2,CSU Williams Science Center,URB,,
+US-CU3,Bernard Brommel Hall,URB,,
+US-CU4,Argonne Testbed for Multiscale Observational Science (ATMOS),OSH,,
+US-CwG,Coweeta Grassland,GRA,,
+US-CX1,"Central Plains Experimental Range 1, Nunn, Colorado",GRA,,
+US-CX2,"Central Plains Experimental Range 2, Nunn, Colorado",GRA,,
+US-CZ1,"Sierra Critical Zone, Sierra Transect, Oak/Pine Woodland, San Joaquin Experimental Range",SAV,,
+US-DCS,Dwarf Cypress Swamp,WET,,
+US-Dea,California UC ANR Desert Research and Extension Center Alfalfa,CRO,,
+US-Deu,California UC ANR Desert Research and Extension Center Urban Farm Tower,URB,,
+US-DGF,South Douglas Fen,WET,,
+US-E32,ARM-SGP-Medford,CVM,,
+US-EPM,Edwards Plateau Martin,SAV,,
+US-FBE,Bob Allen Key LTER East,WAT,,
+US-FR1,Freeman Ranch- Grassland,GRA,,
+US-GR8,Greenfield Rice Northeast 18,CRO,,
+US-GR9,Greenfield Rice Northwest 19,CRO,,
+US-GZ1,"Genesee, ID On-farm site Zone 1",CRO,,
+US-GZ2,"Genesee, ID On-farm site Zone 2",CRO,,
+US-GZ3,"Genesee, ID On-farm site Zone 3",CRO,,
+US-HB5,Francis Marion National Forest Longleaf Pine Restoration,ENF,,
+US-HB6,Loblolly rotation - well drained soils,ENF,,
+US-HB7,Hobcaw Barony Ghost Forest,WET,,
+US-HBa,Climate Smart 1: Afforestation,CRO,,
+US-HBb,Climate-Smart 2: Afforestation,CRO,,
+US-Hn1,Hanford 300 Area,OSH,,
+US-HPY,Hawk Property,WET,,
+US-HRN,Humnoke Carr North Rice Field,CRO,,
+US-HRo,Herring River Old County,WET,,
+US-HRP,Herring River Phragmites,WET,,
+US-HRS,Humnoke Carr South Rice Field,CRO,,
+US-IAA,Iowa State University NW tower,CRO,,
+US-IS1,Illinois SmartFarm - Pesotum Eddy Covariance Site,CRO,,
+US-IS2,Illinois SmartFarm - Villa Grove Eddy Covariance Site,CRO,,
+US-IS3,Illinois SmartFarm - Bondville Eddy Covariance Site,CRO,,
+US-JFM,"Mitchell Creek: Jackson Demonstration State Forest, Intermediate Second-Growth Redwood",ENF,,
+US-JFP,"South Parlin: Jackson Demonstration State Forest, Young Second-Growth Redwood",ENF,,
+US-JLN,Jackson Lane - natural,WET,,
+US-JLR,Jackson Lane - restored,WET,,
+US-Jo3,Jornada Experimental Range Red Lake Playa,BSV,,
+US-Jxg,Jornada Experimental Range Historic Grassland,OSH,,
+US-Jxn,Jornada Experimental Range Novel Grassy Shrubland,OSH,,
+US-Jxs,Jornada Experimental Range Shrubland,OSH,,
+US-KCM,KCMP Tall Tower,CRO,,
+US-KEY,ARPAE-SMARTFARM-OK-Sorghum,CRO,,
+US-KFB,Konza Prairie LTER (4B),GRA,,
+US-KGF,Kingman Farm,GRA,,
+US-KSA,Kegonsa Solar Array,GRA,,
+US-KSC,Kegonsa Solar - Control,CRO,,
+US-KSP,Kegonsa Solar - Pretreatment,CRO,,
+US-KUO,KUOM tower,URB,,
+US-Kyv,Apple Orchard ARS Kearneysville WV,CRO,,
+US-LCW,Los Cerritos Wetland,WET,,
+US-LGr,Lockney Grassland,GRA,,
+US-LMB,Mississippi ARS Arant Bau,CRO,,
+US-LU1,Missouri-Moreau River Basin USDA Certified Organic Farm,CVM,,
+US-MAC,MacArthur Agro-Ecology,WET,,
+US-MDE,Morris Dairy East,CRO,,
+US-MDS,Morris Dairy Southeast,CRO,,
+US-MDW,Morris Dairy West,CRO,,
+US-MFs,Moore Fields,CRO,,
+US-MG1,MPG Ranch Rangeland Restoration,GRA,,
+US-MKG,Maggie Creek Fall Grazed,OSH,,
+US-MKH,Maggie Creek Hay Meadow,GRA,,
+US-MKN,Maggie Creek Non-grazed,OSH,,
+US-MRM,Marsh Resource Meadowlands Mitigation Bank,WET,,
+US-Mtv,Mountain View Pond A1,WET,,
+US-Mur,Murphy's Pond,WET,,
+US-NC6,NC Hill Forest,MF,,
+US-NP1,Business-As-Usual Management (mandanh5),CRO,,
+US-NP2,ASPirational Management (mandani2),CRO,,
+US-NPR,Neil Smith Prairie,GRA,,
+US-NR2,Niwot Ridge Forest (USGS site),ENF,,
+US-Nrf,Nisqually reference,WET,,
+US-Nrs,Nisqually restoring,WET,,
+US-NSW,Newman Seasonal Wetlands,GRA,,
+US-NYi,NYSM - Redfield,GRA,,
+US-NYq,NYSM - Warsaw,CRO,,
+US-NYr,NYSM - Claryville,GRA,,
+US-OF1,Osceola Farm Rice Field - SW,CRO,,
+US-OF2,Osceola Farm Rice Field - NW,CRO,,
+US-OK1,ECB: Site A1 - North Field,CRO,,
+US-OK2,ECB: Site A3 - South Field,CRO,,
+US-PeA,5R Pecan Farm Above Canopy,DBF,,
+US-PiU,Pine Upland,WET,,
+US-PLM,Plum Island Low Marsh,WET,,
+US-PVA,PVAMU Research Farm,CRO,,
+US-Px1,"Phoenix, Maryvale Neighborhood Site",URB,,
+US-Px2,"Phoenix, Encanto Golf Course",GRA,,
+US-Px3,"Phoenix, Desert botanical garden site",BSV,,
+US-Px4,"Phoenix, Encanto Vehicle Lot",URB,,
+US-Px5,ASU Polytech Center for Bio-mediated and Bio-inspired Geotechnics (CBBG) Field Lab,URB,,
+US-RFE,RockyFlats - East site,GRA,,
+US-RFW,RockyFlats - West site,GRA,,
+US-RGG,Glenn County Rice Farm,CRO,,
+US-RGR,Arva Ryan's Field,CRO,,
+US-RSI,Rosemount I10 Field,CRO,,
+US-RSV,Rosemount V8 Field,CRO,,
+US-RTS,Toolik Retrogressive Thaw Slump,GRA,,
+US-SB2,Sweet Briar Grass,CRO,,
+US-SB3,Sweet Briar Clearcut,ENF,,
+US-SBR,Seal Beach National Wildlife Refuge,WET,,
+US-SCc,Southern California Climate Gradient - Desert Chaparral,OSH,,
+US-SDU,South Denver Urban Tower,URB,,
+US-SHS,Secaucus High School Site,WET,,
+US-Si1,Staten Island Fallow,CRO,,
+US-Si2,Staten Island Flooded,CRO,,
+US-SJ1,San Joaquin (Freshwater Marsh Tower 1),WET,,
+US-SJ2,San Joaquin (Freshwater Marsh Tower 2),WET,,
+US-SM1,Texas SmartFarm Project,CRO,,
+US-SM2,Texas A&M SMARTFARM Project Site 2,CRO,,
+US-SM3,Texas A&M SMARTFARM Project Site 3,CRO,,
+US-StS,Strawberry Swamp,WET,,
+US-SVC,Savannah River Control,WSA,,
+US-SVP,Savannah River Prescribe Fire,WSA,,
+US-Sx1,Santee Experimental Forest Longleaf Pine Clearcut,SAV,,
+US-Sx2,Santee Experimental Forest Longleaf Pine Thinned,ENF,,
+US-Sx3,Santee Experimental Forest Unmanaged HW-Pine,MF,,
+US-SZ1,"St. John, WA On-farm site Zone 1",CRO,,
+US-SZ2,"St. John, WA On-farm site Zone 2",CRO,,
+US-SZ3,"St. John, WA On-farm site Zone 3",CRO,,
+US-TCS,Tall Cypress Swamp,WET,,
+US-TFF,Thompson Farm Forest,MF,,
+US-Tsm,"Port Arthur, TX Salt Marsh",WET,,
+US-Tw6,Twitchell East End Burn,WET,,
+US-Tx1,Stiles Farm Prairie,GRA,,
+US-Tx2,Riesel Farm Native Prairie,GRA,,
+US-Tx3,Riesel Farm Aspirational Agriculture,CRO,,
+US-Tx4,Riesel Farm Traditional Agriculture,CRO,,
+US-Tx5,Texas A&M University Farm,CVM,,
+US-Tx6,La Copita Grassland - Savanna,GRA,,
+US-Tx7,La Copita Shrubland - Savanna,CSH,,
+US-Tx8,Danciger Lowland Hardwood Forest,DBF,,
+US-Tx9,Sargent Unit Salt Marsh,WET,,
+US-UG1,East River Riparian,OSH,,
+US-ULM,ULM Flux Tower,DBF,,
+US-UTH,Ogden Bay,WAT,,
+US-UTX,Great Salt Lake South Arm,WAT,,
+US-UTY,Great Salt Lake North Arm,WAT,,
+US-UUC,University of Utah Compass Minerals Flux,WAT,,
+US-UUP,University of Utah Playa Flux,BSV,,
+US-VFP,Virginia Coast Reserve Fowling Point,WET,,
+US-Wb1,Webb Tract Rice,OSH,,
+US-Wb2,Webb Tract Wetland,OSH,,
+US-WEP,West Edge Parking Lot,URB,,
+US-Ylw,Yellow Cab urban,URB,,
